@@ -27,9 +27,9 @@ console.log("г) Product: ", tens * units);
     е) хоча одне з чисел А, В, С негативно.
 * */
 
-let a = Math.floor(Math.random() * 200);    // 0 - 199
-let b = Math.floor(Math.random() * 200);
-let c = Math.floor(Math.random() * 200);
+let a = Math.floor(-100 + Math.random() * 300);    // -100 - 199
+let b = Math.floor(-100 + Math.random() * 300);
+let c = Math.floor(-100 + Math.random() * 300);
 console.log("A: ", a, " B: ", b, " C: ", c);
 
 // а) кожне з чисел A та B більше 100
@@ -46,6 +46,13 @@ if ((a % 2 === 0 && b % 2 !== 0) || (a % 2 !== 0 && b % 2 === 0)) {
     console.log("б) not only one is even");
 }
 
+// в) хоча б одне із чисел A та B позитивно
+if (a > 0 || b > 0) {
+    console.log("в) a or b positive");
+} else {
+    console.log("в) a and b not positive");
+}
+
 // г) кожне із чисел A, B, C кратно трьом
 if (a % 3 === 0 && b % 3 === 0 && c % 3 === 0) {
     console.log("г) a, b, c are multiples of 3");
@@ -58,18 +65,6 @@ if ((a < 50 && b >= 50 && c >= 50) || (a >= 50 && b < 50 && c >= 50) || (a >= 50
     console.log("д) only one number < 50");
 } else {
     console.log("д) not only one number < 50");
-}
-
-a = Math.floor(-10 + Math.random() * 20);    // -10 - 9
-b = Math.floor(-10 + Math.random() * 20);
-c = Math.floor(-10 + Math.random() * 20);
-console.log("A: ", a, " B: ", b, " C: ", c);
-
-// в) хоча б одне із чисел A та B позитивно
-if (a > 0 || b > 0) {
-    console.log("в) a or b positive");
-} else {
-    console.log("в) a and b not positive");
 }
 
 // е) хоча б одне з чисел A, B, C негативно
